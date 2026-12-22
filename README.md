@@ -34,8 +34,10 @@ For a new product, ongoing development, and resuming interrupted work, see the
   a decision supported by evidence, not a requirement to create a document.
 - **Keep effort proportional.** Detail the nearest deliverable; treat later
   scale as assumptions and revisit triggers. Reassess unproductive correction loops.
-- **Edit every text.** The package includes MAN (My Anti-Neuroslop). Every role
-  checks its writing before sending or saving it, including short updates and UI copy.
+- **Edit every text.** The package includes MAN (My Anti-Neuroslop) as the default
+  editorial guide. Every role uses the selected guide before sending or saving text,
+  including short updates and UI copy. The workflow retains your applicable choices
+  when relevant skill instructions conflict.
 - **Separate delivery roles.** The Product coordinator handles project-wide
   direction. You work with a Task coordinator on an approved module; bounded
   internal agents handle planning, implementation, independent review, and final

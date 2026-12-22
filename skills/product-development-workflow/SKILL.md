@@ -11,9 +11,36 @@ This first working version is Codex-only. Discover available capabilities before
 
 ## Start
 
-Read the bundled [MAN editorial guide](references/man/guide.md) at the start if it is
-not already in context. Before saving or sending any authored text, including short replies,
-progress updates, UI strings, artifacts, and delegated work, apply the full guide to Russian
+### Skill selection
+
+When a skill is first needed, consult binding global and project instructions, embedded
+instructions, and recorded project decisions. Inspect only relevant competing sources.
+If an applicable selection already exists, use it. Identical applicable instructions or
+an installed alternative that does not contend for this work need no owner question.
+
+If distinct versions actually contend or their instructions are incompatible, honor
+higher-priority mandatory rules. Explain the competing sources, known versions or other
+observable identities, and practical differences. Ask the owner once which eligible
+copy to use or which source they want updated. Recency alone does not resolve a conflict.
+Never silently replace a shared or globally installed copy. Any source change requires
+the applicable authorization and write permission.
+
+Record the decision, selected source and observable identity, and scope of applicability
+in the existing authorized project decision location. Carry it into new and resumed chats,
+role briefs, and handoffs. If that location is unavailable, retain the decision in available
+handoff or conversation context, disclose the persistence limit, and seek authorized durable
+placement when needed. Reuse an applicable decision without repeating the comparison or
+question. Reopen it only if the choice becomes inapplicable (including unavailable), a
+concrete meaningful change is observed, or the owner requests reconsideration. Check only
+when needed. Pause only transitions that depend on the unresolved version selection and
+continue independent work within existing authority.
+
+### Editorial review
+
+Apply skill selection to MAN at the start, using the bundled
+[MAN editorial guide](references/man/guide.md) by default where applicable. Read the selected
+guide if it is not already in context. Before saving or sending any authored text, including
+short replies, progress updates, UI strings, artifacts, and delegated work, apply the full guide to Russian
 and its general principles idiomatically to other languages. Preserve language, meaning,
 facts, uncertainty, authorial voice, and requested format. During this check preserve code,
 commands, IDs, data, links, verbatim quotations, and markup. Do not invent missing details
@@ -29,7 +56,9 @@ requested. MAN is bundled and requires no separate installation, gate, service, 
 6. Select the first missing or invalidated gate within that stage's scope.
 7. Return one recommended next action; ask only for a decision that existing evidence cannot answer.
 
-Do not mix two active versions. Never silently replace a shared or globally installed copy. Pause only transitions that depend on the unresolved version selection; continue independent authorized work.
+For the workflow itself, use the skill selection rule alongside the installation identity
+check above. Do not mix two active versions of the same skill or treat an unverified
+loaded identity as matched.
 
 For the canonical gates and maturity transitions, read [the lifecycle reference](references/lifecycle.md). For Gate 3.5 or Gate 8, read [the financial model reference](references/financial-model.md).
 
@@ -69,7 +98,7 @@ Use this active order: Context → Problem → Users → Positioning → light G
 
 Gate 3.5 is one short, approximate viability decision before Journey. Gate 8 reuses unchanged Gate 3.5 evidence and deepens the economics only enough for the named investment. There is no active early Gate 4.5.
 
-Use installed specialist skills only when the current gate requires them. If a specialist is unavailable, state the limitation, use a documented fallback only when it can produce decision-grade evidence, and otherwise leave the gate open.
+Use installed specialist skills only when the current gate requires them, following the [skill selection rule](#skill-selection). If a specialist is unavailable, state the limitation, use a documented fallback only when it can produce decision-grade evidence, and otherwise leave the gate open.
 
 ## Maturity
 

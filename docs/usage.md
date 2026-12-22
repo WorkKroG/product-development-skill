@@ -73,10 +73,20 @@ Product. Native capability availability is checked, not assumed.
 
 ## Writing and model defaults
 
-While the workflow is active, each role uses the bundled
-[MAN guide](../skills/product-development-workflow/references/man/guide.md)
-before sending a message or saving text. Russian prose gets the full editorial
-check. In other languages, the editor follows local usage, keeps the author's
+If relevant global, project-local or bundled skill instructions genuinely conflict or different versions compete for the same work,
+Codex should explain the sources, versions and practical differences and ask you to
+choose an eligible copy or specify an update. Mandatory higher-priority instructions
+still apply. Identical instructions and unrelated installed alternatives need no choice.
+Codex records your decision in an existing authorized project location and reuses it
+across chats and roles. If it cannot save the decision, it should explain that limit.
+Only affected work waits for a decision. A choice is revisited if it no longer applies,
+a meaningful change is observed, or you request it. Changing skill files separately
+requires authorization and write permission.
+
+While the workflow is active, each role uses the selected MAN guide before sending
+a message or saving text. The package includes a default
+[MAN guide](../skills/product-development-workflow/references/man/guide.md).
+Russian prose gets the full editorial check. In other languages, the editor follows local usage, keeps the author's
 voice and removes unsupported claims. Code, quotations and data stay intact. Ask for an
 editorial audit if you want to see the findings. No separate installation is needed.
 

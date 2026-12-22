@@ -63,12 +63,14 @@ at or above the starting version, with the assigned effort, subject to explicit 
 
 ## Editorial review
 
-Read [MAN](skills/product-development-workflow/references/man/guide.md) at the start if
-not in context. Apply the [workflow's MAN rule](skills/product-development-workflow/SKILL.md#start)
+Follow the [skill selection rule](skills/product-development-workflow/SKILL.md#skill-selection)
+for needed skills, including MAN. Reuse applicable project decisions and carry them into
+new and resumed chats and delegated briefs. Read the selected MAN guide at the start if
+not in context (by default, [bundled MAN](skills/product-development-workflow/references/man/guide.md)).
+Apply the [workflow's MAN rule](skills/product-development-workflow/SKILL.md#start)
 to all authored text before saving or sending it, including short replies, progress,
-UI strings, artifacts, and delegated work.
-Include the guide location and rule in delegated briefs. Check silently and give editorial
-audits or change lists only when requested.
+UI strings, artifacts, and delegated work. Pass the selected guide location and rule to
+each role. Check silently and give editorial audits or change lists only when requested.
 
 ## GitHub and verification
 
