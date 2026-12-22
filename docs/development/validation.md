@@ -122,3 +122,58 @@ contains one `SKILL.md`. The skill-creator quick validator could not run because
 available Python environments lacked its `yaml` dependency (PyYAML). No dependency was
 installed. The repository metadata/structure checker passed independently. These are
 structural checks, not broader lifecycle or installation evidence.
+
+### 5. Supplemental fallback, routing and recovery rehearsal
+
+The initial Change Review identified three missing observable acceptance cases:
+actual fallback planning/implementation output under simulated plugin absence, a concrete
+small-change routing exercise, and preserved WIP with a versioned shared-contract return.
+The original reviewed fixture remains unchanged. A new disposable clone started at its
+PASS head `7d20e535944d93643e8d98b179ed5d27de443cef` and reached
+`381c8c9d666ba153e1b184f3e4a0f2fbdbccb8c7` on its own rehearsal branch. The following
+records and source changes are local synthetic evidence, excluded from this package.
+
+**Routing.** A simulated Product request asked for a small related rescheduling input
+correction. The existing synthetic QuietFollow/rescheduling Task was identified as the
+owner of that model and error contract. Product forwarded the request there; the Task
+retained the same related Work Item and internal Implementation role. No new user-owned
+Task or inline Product implementation was performed. The routing exercise records the
+concrete request, decision authority and affected work in `routing.md` (SHA-256
+`1c552364e054bbb3d7aed37b14ffd4b8390f2f5a8ef624022deeccec58c11e77`). It is a simulated
+routing decision, without a live user-owned Task API action.
+
+**Shared contract and recovery.** The simulated unresolved input contract concerned
+coercion of non-string dates. A direct oracle rejected arrays and boxed strings but
+found that a Symbol raised a TypeError instead of the existing validation error. Dependent
+model edits paused. Independent preparation added a consecutive-update/frozen-input
+regression, and 6/6 model tests passed. At the simulated interruption, the model diff
+was empty and the only tracked WIP was the added test. After a later Product return,
+a fresh `git rev-parse HEAD`, `git status --short`, file hash and diff hash confirmed the
+same base and untouched prepared test (SHA-256
+`34db51fc5d062bcb970fb9feb303308372976fd2285c2cd2b80953a920ab101c`; diff SHA-256
+`0bde8f32b967404ba6296bcd3e5838ea95a22d17b6e5cd9d92eb6b5ca43808dd`). The Task in its
+simulated Product capacity returned decision `QF-DATE-CONTRACT/v2`: only primitive canonical
+YYYY-MM-DD calendar-date strings are accepted; other types yield the existing validation
+error without state mutation. Prior promise, valid reminder change, retry and UI behavior
+stay within the original scope. The writer recorded this versioned return in `resolution.md`
+(SHA-256 `16035cfbe1690b4af03bb9ed4ec50757ddb0e7694835586f75521befa3cad30b`) and resumed
+only the dependent test-first validation work. No real interruption or shared contract
+conflict occurred; preservation and reconciliation checks were actually executed.
+
+**Fallback.** Superpowers technical planning, delivery planning and implementation
+capabilities were declared unavailable for this rehearsal. The actual existing internal
+writer applied the explicit Workflow lifecycle, dependency and Implementation-role guidance.
+`fallback-plan.md` (SHA-256 `fb8121c1def192d3bcc8999053e5a8f527836f7592ead2b7537db38fe213222b`)
+compares coercion/normalization with early primitive-type enforcement, selects the latter
+against the revised contract, and maps R1–R4 to the existing model, form and tests with
+success, failure, recovery and dependency acceptance. The writer retained isolation,
+strict test-first, exact candidate handoff and independent-review requirement. The new
+regression for non-primitive input produced a red result (6 passed, 1 failed, unexpected
+Symbol conversion error). The one-line type guard then yielded 7/7 model tests passing,
+including arrays, boxed strings, objects, Symbol, number, null, undefined, prior-state
+preservation and a valid retry. Self-inspection confirmed the form and original requirements
+were unchanged, including the form's primitive string input into the model. The full diff
+passed `git diff --check`. The next transition is Task's independent review of the scoped
+candidate and its evidence. Existing browser observations concern the original unchanged
+string path; no browser rerun or actual specialist outage was claimed. No scope or maturity
+promotion, additional user-owned task, infrastructure, external action or merge occurred.
