@@ -47,6 +47,12 @@ REQUIRED_ACTIVE_FILES = (
     "skills/product-development-workflow/references/dependencies.md",
     "skills/product-development-workflow/references/financial-model.md",
     "skills/product-development-workflow/references/lifecycle.md",
+    "skills/product-development-workflow/references/man/LICENSE",
+    "skills/product-development-workflow/references/man/guide.md",
+    "skills/product-development-workflow/references/man/references/katalog.md",
+    "skills/product-development-workflow/references/man/references/leksika.md",
+    "skills/product-development-workflow/references/man/references/primery.md",
+    "skills/product-development-workflow/references/man/references/proverka.md",
     "skills/product-development-workflow/references/quality-gates.md",
 )
 

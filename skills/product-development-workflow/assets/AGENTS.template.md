@@ -66,6 +66,17 @@ or release remain human; do not request an unchanged decision twice.
 - Requested and accepted native model assignments: Unknown
 - Runtime handoff location for transient paths, access checks, and task identities: Unknown
 
+Use the selected installation's `assets/role-prompts.md` and
+`references/codex-runtime.md` for model defaults and automatic selection.
+
+## Editorial review
+
+Read `references/man/guide.md` from the selected Product Development Workflow installation
+at the start if not in context. Apply the workflow's MAN rule to all authored text before
+saving or sending it, including short replies, progress, UI strings, artifacts, and delegated
+work. Include the guide location and rule in delegated briefs. Check silently and report
+editorial findings only when requested.
+
 ## Exceptions
 
 - Project-specific exception, authority, reason, risk, and revisit trigger: Unknown

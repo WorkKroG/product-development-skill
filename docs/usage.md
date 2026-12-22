@@ -71,6 +71,24 @@ reason and evidence pointer. Local decisions stay in the Task; changes affecting
 shared architecture, scope, dependencies, or material cost/risk/schedule go to
 Product. Native capability availability is checked, not assumed.
 
+## Writing and model defaults
+
+While the workflow is active, each role uses the bundled
+[MAN guide](../skills/product-development-workflow/references/man/guide.md)
+before sending a message or saving text. Russian prose gets the full editorial
+check. In other languages, the editor follows local usage, keeps the author's
+voice and removes unsupported claims. Code, quotations and data stay intact. Ask for an
+editorial audit if you want to see the findings. No separate installation is needed.
+
+The [role table](../skills/product-development-workflow/assets/role-prompts.md)
+sets the starting model and reasoning effort. On a new assignment, the coordinator
+selects the newest compatible version available in that family at the same effort.
+If the newest version lacks that effort, the coordinator picks the newest one
+that supports it, down to the starting version. To keep a specific version,
+pin it in your project instructions. If no eligible model is available, only
+the affected role waits. Existing chats keep their settings.
+See the [selection rules](../skills/product-development-workflow/references/codex-runtime.md#model-selection-and-records).
+
 ## Resume without restarting
 
 ```text

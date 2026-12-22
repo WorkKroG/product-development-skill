@@ -129,7 +129,7 @@ v0.1 does not require a separate DSL, YAML configurator or generated AGENTS:
 - current/target stage of development, architectural vision and immediate transition plan;
 - load profile with units of measurement, assumptions, checks and cost constraints;
 - GitHub host/repository, available local commands;
-- roles and exact model/reasoning values;
+- role assignments, selected model IDs and reasoning, and explicit pins or constraints;
 - allowed parallelism and real dependencies;
 - commercial assumptions/goals or non-commercial budget/value constraint;
 - options for applicability of UX/security/release checks.
@@ -480,24 +480,12 @@ excluded. The owner can view and merge through the GitHub UI.
 
 ## 9. Models and skills
 
-The current profile uses the owner's 2026-10-05 model update. The earlier approved
-Recipes matrix established the role boundaries; the model IDs below are current
-assignments, not the IDs used by the historical project:
-
-| Work | Model/reasoning |
-|---|---|
-| Product/Task coordination, decomposition, PLAN review | gpt-6-sol/high |
-| Regular implementation and clear bugfix | gpt-6-sol/medium |
-| Small unambiguous change with low risk, trial mode | gpt-6-luna/medium |
-| Complex debugging | gpt-6-sol/high; escalation gpt-6.1-sol/high |
-| Change Review, including requirements/UX | gpt-6-sol/high |
-| Essential architecture, security review, FINAL, second opinion | gpt-6.1-sol/high |
-
-For early research/PM/finance/UX roles, gpt-6-sol/high is offered in the starting profile;
-this is a v0.1 role offering and was not part of the historical Recipes selection.
-Matrix - product configuration. Runtime availability check; no model
-does not allow silent substitution. When create/follow-up, pass native model/reasoning fields
-and distinguish the assigned model from the independently validated factual one.
+The earlier approved Recipes matrix established the role boundaries. The workflow added
+early research, PM, finance, and UX roles in v0.1. The [role matrix](../../skills/product-development-workflow/assets/role-prompts.md#model-assignment-matrix)
+supersedes the owner's 2026-10-05 model defaults.
+For new assignments select the latest verified stable compatible version in the same
+family at or above the starting version, with the assigned reasoning effort, subject to
+explicit constraints. Follow the [runtime selection and recording policy](../../skills/product-development-workflow/references/codex-runtime.md#model-selection-and-records).
 
 Third-party skills are called by the capability of the current gate. Dependencies reference for each
 contains the purpose when needed, the found name/version and the validity of the fallback.
@@ -563,7 +551,7 @@ This is a delivery order, not permission to immediately carry out the following:
 - Decisions are made at the appropriate level without repeated approval; routine relay
   does not require a person, upward events are compact, project-wide changes are escalated.
 - PLAN, Change Review and FINAL are distinguishable; the wrong version of evidence does not give PASS.
-- No automatic merge, bypass of a denial, or unrequested model change.
+- No automatic merge, bypass of a denial, or model change outside the approved selection policy.
 - Inapplicable gate is separated from unverified; release is not announced by one green CI.
 - All critical scenario cases pass; the rest have an obvious result/limitation,
   without a blanket waiver of security or evidence validity requirements.

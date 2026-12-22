@@ -92,6 +92,18 @@ class WorkflowCheckerCoreTest(unittest.TestCase):
         (self.root / "review-state.json").write_bytes(b'{"fixture":"two"}')
         self.assertEqual(before_state, self.checker.compute_revision(self.root))
 
+    def test_revision_and_required_files_cover_bundled_man(self):
+        self.populate_revision_inputs()
+        directory = "skills/product-development-workflow/references/man"
+        for path in (ROOT / directory).rglob("*"):
+            if path.is_file():
+                relative = path.relative_to(ROOT).as_posix()
+                with self.subTest(path=relative):
+                    self.assertIn(relative, self.checker.REQUIRED_ACTIVE_FILES)
+        before = self.checker.compute_revision(self.root)
+        self.write(f"{directory}/guide.md", b"changed guide")
+        self.assertNotEqual(before, self.checker.compute_revision(self.root))
+
     def test_missing_file_has_a_stable_revision_frame(self):
         first = self.checker.compute_revision(self.root)
         second = self.checker.compute_revision(self.root)

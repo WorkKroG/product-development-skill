@@ -30,54 +30,74 @@ class SkillContractTest(unittest.TestCase):
             self.read_active("assets/role-prompts.md"),
             "## Model assignment matrix", "Pass model and reasoning",
         )
-        self.assertEqual({
-            "Product coordination": ("gpt-6-sol", "high"),
-            "Task coordination and decomposition": ("gpt-6-sol", "high"),
-            "PLAN review": ("gpt-6-sol", "high"),
-            "Ordinary Implementation and bugfix": ("gpt-6-sol", "medium"),
-            "Small obvious low-risk change or trial": ("gpt-6-luna", "medium"),
-            "Complex debugging": ("gpt-6-sol", "high"),
-            "Complex debugging escalation": ("gpt-6.1-sol", "high"),
-            "Change Review": ("gpt-6-sol", "high"),
-            "Substantial architecture": ("gpt-6.1-sol", "high"),
-            "Security review": ("gpt-6.1-sol", "high"),
-            "FINAL": ("gpt-6.1-sol", "high"),
-            "Independent second opinion": ("gpt-6.1-sol", "high"),
-            "Early research, PM, finance, and UX": ("gpt-6-sol", "high"),
-        }, roles)
+        expected = {
+            "Product coordination": ("sol", "high"),
+            "Task coordination and decomposition": ("sol", "high"),
+            "PLAN review": ("sol", "high"),
+            "Ordinary Implementation and bugfix": ("sol", "medium"),
+            "Small obvious low-risk change or trial": ("luna", "medium"),
+            "Complex debugging": ("sol", "high"),
+            "Complex debugging escalation": ("astra", "high"),
+            "Change Review": ("sol", "high"),
+            "Substantial architecture": ("astra", "high"),
+            "Security review": ("astra", "high"),
+            "FINAL": ("astra", "high"),
+            "Independent second opinion": ("astra", "high"),
+            "Early research, PM, finance, and UX": ("sol", "high"),
+        }
+        self.assertEqual(set(expected), set(roles))
+        minimum = {"sol": (6, 2), "astra": (6, 3), "luna": (6, 0)}
+        for role, (family, effort) in expected.items():
+            with self.subTest(role=role):
+                model, reasoning = roles[role]
+                match = re.fullmatch(r"gpt-(\d+(?:\.\d+)*)-(sol|astra|luna)", model)
+                self.assertIsNotNone(match, model)
+                self.assertEqual(family, match.group(2))
+                version = tuple(map(int, match.group(1).split(".")))
+                self.assertGreaterEqual(version + (0,) * max(0, 2 - len(version)), minimum[family])
+                self.assertEqual(effort, reasoning)
 
-    def test_current_model_counterparts_agree_with_active_roles(self):
-        roles = self.model_rows(
-            self.read_active("assets/role-prompts.md"),
-            "## Model assignment matrix", "Pass model and reasoning",
-        )
-        agents = self.model_rows(
-            (ROOT / "AGENTS.md").read_text(encoding="utf-8"),
-            "## Models", "## GitHub and verification",
-        )
-        spec = self.model_rows(
-            (ROOT / "docs/development/SPEC.md").read_text(encoding="utf-8"),
-            "## 9. Models and skills", "For early research/PM/finance/UX roles",
-        )
-        counterparts = (
-            (agents, "Product/Task coordination, decomposition, PLAN review", "gpt-6-sol / high"),
-            (agents, "Ordinary implementation and bugfix", "gpt-6-sol / medium"),
-            (agents, "Small obvious low-risk change, trial", "gpt-6-luna / medium"),
-            (agents, "Complex debugging", "gpt-6-sol / high; escalation gpt-6.1-sol / high"),
-            (agents, "Change Review", "gpt-6-sol / high"),
-            (agents, "Substantial architecture, security review, FINAL, second opinion", "gpt-6.1-sol / high"),
-            (agents, "Early research, PM, finance, and UX", "gpt-6-sol / high"),
-            (spec, "Product/Task coordination, decomposition, PLAN review", "gpt-6-sol/high"),
-            (spec, "Regular implementation and clear bugfix", "gpt-6-sol/medium"),
-            (spec, "Small unambiguous change with low risk, trial mode", "gpt-6-luna/medium"),
-            (spec, "Complex debugging", "gpt-6-sol/high; escalation gpt-6.1-sol/high"),
-            (spec, "Change Review, including requirements/UX", "gpt-6-sol/high"),
-            (spec, "Essential architecture, security review, FINAL, second opinion", "gpt-6.1-sol/high"),
-        )
-        for table, role, assignment in counterparts:
-            with self.subTest(role=role, assignment=assignment):
-                self.assertEqual((assignment,), table.get(role))
-        self.assertEqual(("gpt-6-sol", "high"), roles["Early research, PM, finance, and UX"])
+    def test_model_defaults_have_one_source(self):
+        matrix = ACTIVE / "assets/role-prompts.md"
+        for path in (
+            ROOT / "AGENTS.md",
+            ROOT / "docs/development/SPEC.md",
+            ACTIVE / "references/codex-runtime.md",
+        ):
+            with self.subTest(path=path):
+                content = path.read_text(encoding="utf-8")
+                links = re.findall(r"\[[^]]+\]\(([^)#]+)(?:#[^)]*)?\)", content)
+                self.assertIn(matrix.resolve(), [(path.parent / link).resolve() for link in links])
+                self.assertNotRegex(
+                    content, r"(?m)^\|[^\n]*gpt-\d+(?:\.\d+)*-(?:sol|astra|luna)"
+                )
+        profile = self.read_active("assets/project-profile.template.md")
+        self.assertIn("assets/role-prompts.md", profile)
+        self.assertIn("references/codex-runtime.md", profile)
+        self.assertNotRegex(profile, r"gpt-\d+(?:\.\d+)*-(?:sol|astra|luna)")
+
+    def test_man_is_bundled_and_routed_to_all_roles(self):
+        guide = ACTIVE / "references/man/guide.md"
+        for path in (
+            ACTIVE / "SKILL.md",
+            ACTIVE / "assets/role-prompts.md",
+            ACTIVE / "assets/AGENTS.template.md",
+            ROOT / "AGENTS.md",
+        ):
+            with self.subTest(path=path):
+                self.assertIn("references/man/guide.md", path.read_text(encoding="utf-8"))
+        self.assertTrue(guide.is_file())
+        links = re.findall(r"\[[^]]+\]\((references/[^)]+)\)", guide.read_text(encoding="utf-8"))
+        self.assertTrue({
+            "references/katalog.md", "references/leksika.md",
+            "references/proverka.md",
+        }.issubset(links))
+        for name in ("katalog", "leksika", "proverka", "primery"):
+            self.assertTrue((guide.parent / "references" / f"{name}.md").is_file())
+        license_text = (guide.parent / "LICENSE").read_text(encoding="utf-8")
+        self.assertIn("MIT License", license_text)
+        self.assertIn("Copyright (c) 2026 Andrei Nosov", license_text)
+        self.assertEqual([ACTIVE / "SKILL.md"], list(ACTIVE.rglob("SKILL.md")))
 
     def test_light_viability_precedes_journey(self):
         lifecycle = self.read_active("references/lifecycle.md")

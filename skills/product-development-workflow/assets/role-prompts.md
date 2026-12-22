@@ -4,29 +4,32 @@ Adapt only the assigned role prompt. Supply exact project identities, authority,
 current state at runtime; never store transient task IDs, machine paths, credentials, or
 access observations in this portable asset.
 
+Include the [editorial rule](../SKILL.md#start) in every role brief, even when copying
+only one role. Give the worker the location of `references/man/guide.md` in the selected
+installation. Each worker reads MAN if needed, silently checks all text before saving
+or sending it, and passes the same rule and guide location to any delegated role.
+
 ## Model assignment matrix
 
-| Role or work | Requested model | Reasoning |
+| Role or work | Starting model | Reasoning |
 |---|---|---|
-| Product coordination | `gpt-6-sol` | `high` |
-| Task coordination and decomposition | `gpt-6-sol` | `high` |
-| PLAN review | `gpt-6-sol` | `high` |
-| Ordinary Implementation and bugfix | `gpt-6-sol` | `medium` |
+| Product coordination | `gpt-6.2-sol` | `high` |
+| Task coordination and decomposition | `gpt-6.2-sol` | `high` |
+| PLAN review | `gpt-6.2-sol` | `high` |
+| Ordinary Implementation and bugfix | `gpt-6.2-sol` | `medium` |
 | Small obvious low-risk change or trial | `gpt-6-luna` | `medium` |
-| Complex debugging | `gpt-6-sol` | `high` |
-| Complex debugging escalation | `gpt-6.1-sol` | `high` |
-| Change Review | `gpt-6-sol` | `high` |
-| Substantial architecture | `gpt-6.1-sol` | `high` |
-| Security review | `gpt-6.1-sol` | `high` |
-| FINAL | `gpt-6.1-sol` | `high` |
-| Independent second opinion | `gpt-6.1-sol` | `high` |
-| Early research, PM, finance, and UX | `gpt-6-sol` | `high` |
+| Complex debugging | `gpt-6.2-sol` | `high` |
+| Complex debugging escalation | `gpt-6.3-astra` | `high` |
+| Change Review | `gpt-6.2-sol` | `high` |
+| Substantial architecture | `gpt-6.3-astra` | `high` |
+| Security review | `gpt-6.3-astra` | `high` |
+| FINAL | `gpt-6.3-astra` | `high` |
+| Independent second opinion | `gpt-6.3-astra` | `high` |
+| Early research, PM, finance, and UX | `gpt-6.2-sol` | `high` |
 
-Pass model and reasoning through native assignment fields. Record Requested
-model/reasoning, Accepted native assignment, and Independently verified runtime fact
-separately. Prompt text is not runtime proof. Never silently substitute; if a required
-assignment is unavailable, block only the dependent role unless the owner approves a
-reviewed profile change.
+Pass model and reasoning through native assignment fields. For each new assignment,
+exclude versions that lack the required effort before choosing the newest eligible
+version. Follow the [runtime selection and recording policy](../references/codex-runtime.md#model-selection-and-records).
 
 ## Product coordinator — user-owned task
 
