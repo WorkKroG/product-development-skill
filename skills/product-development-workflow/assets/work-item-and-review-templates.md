@@ -19,6 +19,9 @@ agent API. A queued client ID is provisional, not a usable Native ID.
 - Scope/non-goals: `<included and excluded work>`
 - Binding sources: `<authoritative artifacts and identities>`
 - Requirement ownership: `<binding source + mandatory requirement -> owning Work Item -> observable acceptance>`
+- Design and interface trace: `<requirement -> design decision -> file/interface -> constraints/dependencies -> success and failure checks>`
+- Engineering capability: `<selected skill/version or eligible fallback; limitations>`
+
 - Child-brief reconciliation: `<approved Work Item comparison and any resolved discrepancy>`
 - Dependencies: `<ordering and stable shared contracts>`
 - Maturity identity: `<current and target stage>`
@@ -39,6 +42,11 @@ agent API. A queued client ID is provisional, not a usable Native ID.
 - Constraints: `<non-bypass and other boundaries>`
 - Current state/findings: `<evidence-backed state>`
 - Next action: `<one unresolved transition>`
+
+Implementation returns the exact candidate and changed paths, test-first evidence, fresh
+checks, self-inspected diff, limitations and any unresolved shared-contract conflict. Keep
+linked edits in one Work Item and one initial review; retain corrections and reusable
+evidence on the same branch.
 
 ## Review record
 

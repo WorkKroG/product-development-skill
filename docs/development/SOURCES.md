@@ -79,6 +79,17 @@ and copyright notice by Andrei Nosov accompany them in the installable folder.
 The workflow supplies the default editing behavior. Upstream installers and client
 metadata are excluded.
 
+## S9. Decision, prototype and engineering guidance · December 2026
+
+- Matt Pocock, [skills at 6634aff](https://github.com/mattpocock/skills/tree/6634aff3416b6cd9cc6ac825ab68349096ff35eb), MIT. The original Grilling `SKILL.md` is distributed unchanged as [guide.md](../../skills/product-development-workflow/references/grilling/guide.md) with its [MIT notice](../../skills/product-development-workflow/references/grilling/LICENSE). Domain Modeling, Grill with Docs and Prototype inform the adapted lifecycle guidance; their text and client metadata are not bundled.
+- Jesse Vincent and Superpowers contributors, [Superpowers 7.1.0](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195), MIT. The locally available 7.1.0 brainstorming, writing-plans and implementer prompt inform Gates 11–13 and existing role briefs. Workflow adapts the engineering guidance and retains its own topology and review policy. No upstream files are bundled.
+- Impeccable by Paul Bakaus, [upstream repository](https://github.com/pbakaus/impeccable) (Apache-2.0 at `55f7edda71f07aabab7855a65166841a25442dfe`). The locally observed skill is 4.0.4, `SKILL.md` SHA-256 `a1ea82ce80f4db6f53757a84fc37b639fdc2354ca25e54a30ab6d45dcf944628`, audit reference SHA-256 `910461b1c1f8216155165955c860a884a1e2f557cb38f21ef512ea90ef6503c2`. Its upstream version equivalence was not established; use installed design and audit guidance conditionally. No files are bundled.
+- Google Labs, [DESIGN.md format](https://github.com/google-labs-code/design.md/tree/326ec860e51fce0241ce4d750df0fe880a374759), Apache-2.0. Consulted the README format (structured tokens and rationale) and optional lint. No files are bundled.
+- Vercel Labs, [Web Interface Guidelines](https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md), MIT. Selected label association, focus visibility and form error/recovery criteria for the browser rehearsal. No files are bundled.
+
+Source and license reads used authenticated `gh` against `github.com`; the existing installed
+Superpowers and Impeccable capabilities were inspected without installation or update.
+
 ## Limits
 
 The observations above describe the original transfer, not the current validation state.

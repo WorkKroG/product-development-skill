@@ -52,6 +52,45 @@ technical and delivery planning, implementation, verification, release, and lear
 The [lifecycle reference](../skills/product-development-workflow/references/lifecycle.md)
 contains detailed criteria if you need them.
 
+## Lifecycle map
+
+The gates run in the following canonical order. Select specialist guidance only when
+its capability helps produce the needed evidence. If unavailable, use an explicit
+Workflow fallback when it meets the same evidence standard; otherwise keep the
+applicable gate open.
+
+| Gate | Relevant skill or capability |
+|---|---|
+| 0 Context | Workflow inventory and evidence reconciliation |
+| 1 Problem | PM / `$problem-framing-canvas` |
+| 2 Users | PM / `$jobs-to-be-done`, `$proto-persona` |
+| 3 Positioning | PM / `$positioning-workshop` |
+| 3.5 Light viability | Finance / bounded experiment decision |
+| 4 Journey | PM / `$customer-journey-mapping-workshop` |
+| 5 Scope | PM / `$prioritization-advisor`, `$user-story-mapping-workshop` |
+| 6 Requirements | PM / `$prd-development`, `$user-story`, `$user-story-splitting` |
+| 7 Challenge | Independent challenge, e.g. grill-me or rubric |
+| 8 Finance | Finance / proportionate investment assessment |
+| 9 UX | `$impeccable` design and critique; Google DESIGN.md when useful |
+| 10 Risk | Security and risk assessment |
+| 11 Technical plan | Superpowers brainstorming, technical comparison |
+| 12 Delivery plan | Superpowers writing-plans, `$roadmap-planning` where relevant; independent PLAN |
+| 13 Implementation | Superpowers implementer guidance; independent Change Review |
+| 14 Verification | Tests, browser evidence, applicable Impeccable audit and Vercel web guidelines; FINAL for integrated delivery |
+| 15 Release | Release, recovery and operations capability |
+| 16 Learn | Product measurement and feedback |
+
+**Cross-gate options** · Grilling for material decisions or at the owner’s request,
+Domain Modeling and Grill with Docs for ambiguous behavior, and a bounded Prototype
+for one open question. The prototype returns its findings to the originating gate.
+
+**Maturity** · working prototype → MVP → scale 1 → scale 2 → mature operation.
+Each stage has its own evidence depth; a prototype experiment does not promote maturity.
+
+**Across all roles** · MAN editorial review, skill selection and evidence continuity.
+There is no requirement to install every listed specialist. Workflow retains approvals,
+dispatch and independent reviews. See [capability boundaries](../skills/product-development-workflow/references/dependencies.md).
+
 ## Where work and decisions happen
 
 | Role | Responsibility | Where you participate |
@@ -63,7 +102,9 @@ contains detailed criteria if you need them.
 A new user-owned task requires your authorization and native platform support.
 Internal agents and user-owned tasks are different execution types. Reviewers
 receive requirements and the exact candidate independently of the author's
-conversation. Changes after review require review of the new candidate.
+conversation. Changes after review require a fresh verdict on the new candidate. One coherent delivery
+gets one initial Change Review and one PR; Product delegates even small related changes
+to the responsible Task. Corrections stay there, retaining verified unaffected evidence.
 
 Task coordinators report only meaningful transitions upward: `ACTIVE`,
 `ESCALATION_REQUIRED`, `READY_FOR_INTEGRATION`, `DONE`, or `CANCELLED`, with a short

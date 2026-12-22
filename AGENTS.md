@@ -12,6 +12,8 @@ requirements, including the old heavy Gate 4.5 and mandatory detailed early fina
 
 ## Sources and current step
 
+The [user guide lifecycle map](docs/usage.md#lifecycle-map) shows canonical gates, conditional specialist capabilities and cross-gate options.
+
 - `docs/development/PROJECT_STATUS.md`: current stage and next action.
 - `docs/development/SPEC.md`: target behavior and accepted principles; remaining proposals stay explicit.
 - `docs/development/AUDIT.md`: A01–A24 audit findings.

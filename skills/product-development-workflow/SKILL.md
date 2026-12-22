@@ -100,6 +100,12 @@ Gate 3.5 is one short, approximate viability decision before Journey. Gate 8 reu
 
 Use installed specialist skills only when the current gate requires them, following the [skill selection rule](#skill-selection). If a specialist is unavailable, state the limitation, use a documented fallback only when it can produce decision-grade evidence, and otherwise leave the gate open.
 
+Product or Task may use [Grilling](references/grilling/guide.md) for a material open
+decision or at the owner’s request at any gate. Follow the [decision and prototype
+guidance](references/lifecycle.md#cross-gate-options) for authority, domain modeling,
+Grill with Docs and bounded experiments. A prototype returns evidence to its originating
+decision without moving the gate or maturity stage.
+
 ## Maturity
 
 Track these five stages separately:

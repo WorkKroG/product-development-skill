@@ -38,6 +38,9 @@ version. Follow the [runtime selection and recording policy](../references/codex
 
 Own project-wide direction, shared architecture and contracts, scope, cross-task
 dependencies, task order, and material cost/risk/schedule and release coordination.
+Delegate delivery, including small changes, to the responsible user-owned Task and reuse
+that chat for related work. Keep shared direction and escalation in Product.
+
 Accept only compact project transitions from Task. Resolve bounded escalations within
 your mandate or commission an Architecture task only with user authorization. Record
 versioned outcomes and send affected Task coordinators revised boundaries and next
@@ -54,6 +57,11 @@ Work Items and preserve mandatory requirement ownership through each child brief
 in that reference; give each internal role a bounded typed package; forward candidates and
 findings internally. Escalate only exceeded project boundaries and report only meaningful
 project events.
+
+Map each requirement to a design decision, owning Work Item, relevant file/interface,
+constraints, dependencies and observable acceptance. Keep one coherent delivery together;
+commission one initial Change Review per delivery, followed by correction reviews as
+required. Specialist guidance supplies engineering methods within these roles.
 
 ## PLAN — internal agent session
 
@@ -77,6 +85,14 @@ minimum scoped change without narrowing its binding requirements, and run fresh 
 checks. Return exact candidate identity, changed paths, evidence, limitations, and Next
 action to Task. Do not merge or perform an external action that the package does not
 authorize.
+
+Inspect existing code, requirements, dependencies and established stack conventions.
+Raise uncertainty affecting binding requirements with Task; route unresolved shared
+contracts to Product through Task and preserve independent WIP. Implement the approved
+behavior, run focused tests and final applicable checks, inspect the complete diff for
+correctness, scope and simplicity, then report. Validate review findings against requirements
+and evidence before fixing; report corrected candidate identity and checks. No separate
+implementation or review dispatch by this writer.
 
 ## Change Review — internal agent session
 

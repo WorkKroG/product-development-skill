@@ -21,6 +21,10 @@ repository mutation, merge, publication, pilot, spending, or release.
   owner authorizes Product to commission it. It uses bounded internal agents and an
   independent reviewer, then returns a versioned architecture decision package.
 
+Product delegates delivery, including small changes, to the responsible user-owned Task
+coordinator and reuses that chat for related work. Task alone dispatches the bounded
+implementation and review sessions; Product retains shared direction and escalation.
+
 The owner works directly with Task for local decisions and with Product or the
 authorized Architecture task for substantive project-wide choices. Ordinary internal
 technical details remain with the responsible agent and reviewer. Manual merge and
@@ -36,6 +40,12 @@ service state. Preserve completed work; never recreate accepted Work Items.
 Use this complete delivery sequence for each approved candidate: Work Item → optional Issue → isolated branch/worktree → Implementation → Change Review → one PR → manual merge.
 Create the Issue only when it is useful or required. Keep the one reviewed candidate in
 one PR so integration does not fragment its scope or evidence.
+
+One coherent delivery gets one independent initial Change Review and one PR. Keep
+related code, tests, documentation and fixes together; split only for an independently
+verifiable outcome with a concrete reason. Steps, commits, files, UI checks and specialist
+checklists do not each trigger a review. PLAN and FINAL serve their distinct purposes.
+Use specialist engineering guidance without importing its separate orchestration or reviews.
 
 Every work or handoff package uses typed identities. Record Role, Executor kind and
 Native ID, Parent identity (kind and native ID), and Report to identity (kind and native
