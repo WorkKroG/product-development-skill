@@ -56,17 +56,19 @@ by switching tools, credentials, or executor. Continue unrelated authorized work
 
 ## Models
 
-Use native model/reasoning fields and verify availability; never silently substitute:
+Use the [role matrix](skills/product-development-workflow/assets/role-prompts.md#model-assignment-matrix)
+and [runtime selection policy](skills/product-development-workflow/references/codex-runtime.md#model-selection-and-records).
+For new assignments select the latest verified stable compatible version in the same family
+at or above the starting version, with the assigned effort, subject to explicit constraints.
 
-| Stage | Model / reasoning |
-|---|---|
-| Product/Task coordination, decomposition, PLAN review | gpt-6-sol / high |
-| Ordinary implementation and bugfix | gpt-6-sol / medium |
-| Small obvious low-risk change, trial | gpt-6-luna / medium |
-| Complex debugging | gpt-6-sol / high; escalation gpt-6.1-sol / high |
-| Change Review | gpt-6-sol / high |
-| Substantial architecture, security review, FINAL, second opinion | gpt-6.1-sol / high |
-| Early research, PM, finance, and UX | gpt-6-sol / high |
+## Editorial review
+
+Read [MAN](skills/product-development-workflow/references/man/guide.md) at the start if
+not in context. Apply the [workflow's MAN rule](skills/product-development-workflow/SKILL.md#start)
+to all authored text before saving or sending it, including short replies, progress,
+UI strings, artifacts, and delegated work.
+Include the guide location and rule in delegated briefs. Check silently and give editorial
+audits or change lists only when requested.
 
 ## GitHub and verification
 

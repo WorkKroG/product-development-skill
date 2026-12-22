@@ -62,6 +62,13 @@ Use links and stable identities. Keep every unresolved value literally `Unknown`
 
 ## Models
 
+Use the selected installation's `assets/role-prompts.md` as the single source of starting
+models and reasoning efforts, and `references/codex-runtime.md` for selecting new
+assignments. Record the concrete selected ID and effort against its starting values.
+Past assignments do not constrain future selections.
+
+- Explicit model pins or constraints and their authority: Unknown
+
 | Role/stage | Requested model/reasoning | Accepted native assignment | Independently verified runtime fact |
 |---|---|---|---|
 | Unknown | Unknown | Unknown | Unknown |

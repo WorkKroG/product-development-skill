@@ -15,4 +15,7 @@ Check only the capability needed by the current dependent stage. Record the actu
 
 An Allowed fallback is valid only when an explicit harness reference or rubric plus available general capability can produce decision-grade evidence proportional to scope and risk. Record the absent specialization and the fallback's limitation. Block the gate when decision-grade evidence cannot be produced safely, an explicit user or project policy requires the missing specialist, or the risk or decision needs evidence or expertise the fallback cannot supply. Security and Finance stay open when general capability cannot reach that threshold. **BLOCKED is not PASS.** Missing capability blocks only the dependent gate or transition, not unrelated authorized work.
 
-**Do not install dependencies silently**. Installation, plugin connection, account access, model substitution, or another external change requires its own applicable mandate and platform permission.
+**Do not install dependencies silently**. Installation, plugin connection, account access,
+or another external change requires its own applicable mandate and platform permission.
+Follow the [runtime policy](codex-runtime.md#model-selection-and-records) for model
+selection. Assignments outside it require separate approval.

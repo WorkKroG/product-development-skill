@@ -4,7 +4,7 @@ Use these rules only when the current stage or action depends on a Codex, model,
 
 ## Bounded capability checks
 
-Perform at most one bounded capability check for each capability on which the current stage or action actually depends. Record `available`, `unavailable`, or `unknown`, plus the observed tool or model name, version when observable, and limitation. Do not scan or install an entire catalog. Recheck only after relevant drift, resume, or a changed dependent stage.
+Perform at most one bounded capability check for each capability on which the current stage or action actually depends. Record `available`, `unavailable`, or `unknown`, plus the observed tool or model name, version when observable, and limitation. Do not scan or install an entire catalog. Recheck only after relevant drift, resume, a changed dependent stage, or when selecting a model for a new assignment.
 
 ## User-owned task identity
 
@@ -39,15 +39,36 @@ checks, then explicitly record the replacement agent ID before continuing the sa
 Item. Update the affected existing task or monitor at a safe boundary, record
 acknowledgement of the current process identity, and do not recreate completed work.
 
-## Model records
+## Model selection and records
 
-Record these separately:
+For each new role assignment, read the current native model list once.
+
+1. Get the family, minimum version and required effort from the [role matrix](../assets/role-prompts.md#model-assignment-matrix).
+   Explicit user or approved project constraints take precedence. With an exact pin,
+   verify that assignment and use only that version.
+2. **Filter before comparing versions.** Keep only stable models in the assigned family
+   at or above the minimum that explicitly support the required effort. Discard previews
+   and entries with unknown support. Never lower or raise the effort to use a newer model.
+3. Automatically select the newest remaining version, even if the starting version has
+   retired. Compare version components numerically (6.10 is newer than 6.9). If no model
+   qualifies or an exact pin is unavailable, report the reason and pause only that role.
+
+For example, if version 8.2 supports only `high` and 8.1 supports `medium` and `high`,
+a role requiring `medium` selects 8.1, assuming both versions meet the other constraints.
+
+Do not poll or guess model IDs. Selection does not authorize new spending, policy
+bypasses, changes to existing sessions, or edits to shared or global settings.
+
+Record the concrete selection against the starting model and effort, including any
+applicable constraint. Pass the selected values through native fields and record separately:
 
 - **Requested model/reasoning:** the role's requested native values.
 - **Accepted native assignment:** what the platform accepted or reported.
 - **Independently verified runtime fact:** only what a reliable runtime source actually establishes.
 
-No prompt text proves the executing model. Never silently substitute a requested model. If a required model is unavailable, block only the dependent role or stage unless the owner approves a reviewed profile change.
+No prompt text proves the executing model. If the platform reports a different
+model or effort from the one requested, flag the mismatch and pause that role.
+Going outside this policy requires a reviewed profile change and owner approval.
 
 ## Authority and platform denial
 

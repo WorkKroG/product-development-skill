@@ -34,6 +34,8 @@ For a new product, ongoing development, and resuming interrupted work, see the
   a decision supported by evidence, not a requirement to create a document.
 - **Keep effort proportional.** Detail the nearest deliverable; treat later
   scale as assumptions and revisit triggers. Reassess unproductive correction loops.
+- **Edit every text.** The package includes MAN (My Anti-Neuroslop). Every role
+  checks its writing before sending or saving it, including short updates and UI copy.
 - **Separate delivery roles.** The Product coordinator handles project-wide
   direction. You work with a Task coordinator on an approved module; bounded
   internal agents handle planning, implementation, independent review, and final
@@ -50,6 +52,8 @@ The current workflow targets Codex. Full coordination depends on native task,
 subagent, messaging, and review capabilities; availability must be checked in
 your environment. Missing capabilities must be disclosed, not simulated.
 Specialist tools are needed only for the stage that actually requires them.
+For new roles, the workflow selects the latest compatible model in the assigned
+family at the specified reasoning effort. See [writing and model defaults](docs/usage.md#writing-and-model-defaults).
 
 A bounded synthetic pilot exercised selected workflow behaviors. It did not
 prove live cross-task routing, production readiness, or end-to-end installation,

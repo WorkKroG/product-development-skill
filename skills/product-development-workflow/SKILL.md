@@ -11,6 +11,16 @@ This first working version is Codex-only. Discover available capabilities before
 
 ## Start
 
+Read the bundled [MAN editorial guide](references/man/guide.md) at the start if it is
+not already in context. Before saving or sending any authored text, including short replies,
+progress updates, UI strings, artifacts, and delegated work, apply the full guide to Russian
+and its general principles idiomatically to other languages. Preserve language, meaning,
+facts, uncertainty, authorial voice, and requested format. During this check preserve code,
+commands, IDs, data, links, verbatim quotations, and markup. Do not invent missing details
+or add unrequested placeholders. Examples are illustrative. For workflow work, check silently
+and return the requested deliverable. Use MAN's audit and change-report formats only when
+requested. MAN is bundled and requires no separate installation, gate, service, or agent.
+
 1. Determine whether the request is to start, resume, audit, work on a module, or prepare a release.
 2. Read existing repository guidance and artifacts; recognize their current names instead of creating duplicates.
 3. When known, establish the selected release, commit, or content identity and compare it with the actually loaded identity.

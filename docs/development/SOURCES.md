@@ -67,6 +67,18 @@ early Gate 4.5 overlaps this purpose. The specification replaces it with light G
 retains Gate 8 for investment-proportionate refinement, reusing existing research.
 The installed skill and historical baseline remain unchanged.
 
+## S8. MAN (My Anti-Neuroslop)
+
+The [bundled guide](../../skills/product-development-workflow/references/man/guide.md)
+and four Russian reference files come from
+[crruton/MAN at 3a81273](https://github.com/crruton/MAN/tree/3a81273dcdb0f19804cea5a5a94890c7c74b3cf9/skills/anti-neuroslop).
+The upstream `SKILL.md` is named `guide.md` here to keep one workflow entry point.
+The files retain their original contents and relative paths to the references.
+The [MIT license](../../skills/product-development-workflow/references/man/LICENSE)
+and copyright notice by Andrei Nosov accompany them in the installable folder.
+The workflow supplies the default editing behavior. Upstream installers and client
+metadata are excluded.
+
 ## Limits
 
 The observations above describe the original transfer, not the current validation state.

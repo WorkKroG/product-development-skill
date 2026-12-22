@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Bundle MAN for silent editing of every role's prose, including messages and interface copy.
+- Select the latest compatible model for each new assignment while preserving the family, reasoning effort and explicit project pins.
 - Rename the product from Product Development Harness and the active skill from `product-development-cycle` to Product Development Workflow (`product-development-workflow`).
 - Add Task-local decisions and bounded internal-agent planning, implementation, and independent review.
 - Add proportional process guidance, correction stopping, explicit goal changes, and bounded recovery.
