@@ -23,7 +23,7 @@ stages to mature operation, and on the actual risk.
 | 4–8 Journey, scope, requirements, challenge, finance | Customer Journey Mapping, Prioritization, User Story Mapping, PRD Development, independent challenge, finance | A chosen product slice, testable requirements, challenged assumptions and an assessment of the proposed investment |
 | 9–10 UX, risk | Impeccable for design and critique, Google `DESIGN.md` when a durable design contract helps, security assessment | Flows and error states, applicable accessibility and risk requirements |
 | 11–12 Technical and delivery plans | Superpowers brainstorming and writing-plans, Roadmap Planning where relevant | Architecture tradeoffs, an independently reviewed plan and testable Work Items |
-| 13–14 Implementation and verification | Superpowers implementer guidance, tests, independent review, applicable Impeccable audit and Vercel web guidelines | An exact candidate with behavioral evidence, including browser checks for affected UI |
+| 13–14 Implementation and verification | Superpowers implementer guidance, tests, independent review, applicable Impeccable audit and Vercel web guidelines for remaining interface gaps (labels, focus, errors, state visibility) | An exact candidate with behavioral evidence, including browser checks for affected UI |
 | 15–16 Release and learn | Release and operations capabilities, product measurement | An authorized rollout with recovery and monitoring in place, followed by feedback that informs the next decision |
 
 See the [full lifecycle map](docs/usage.md#lifecycle-map) for individual gates and
@@ -37,14 +37,17 @@ At any gate, you can use the bundled Grilling interview to resolve a material
 open decision. Domain Modeling and Grill with Docs help settle ambiguous domain
 terms and behavior using existing documents and code. A bounded Prototype tests
 one unresolved question and returns observations to the originating gate.
-Across all roles, the bundled MAN (My Anti-Neuroslop) guide provides editorial
-review of messages, documents and UI text. The workflow retains your applicable
-choices when relevant skill instructions conflict.
+Every role applies the selected MAN (My Anti-Neuroslop) editorial guide before
+sending messages or saving text, including documents and UI copy. The package
+includes a default MAN guide. The workflow retains your applicable choices when
+relevant skill instructions conflict.
 
 ### Where you work with Codex
 
 - **Product conversation.** Discuss project direction, priorities, shared
-  architecture and dependencies with the Product coordinator.
+  architecture and dependencies with the Product coordinator. Product delegates
+  approved modules to their responsible Task conversations. Creating a new
+  user-owned Task requires your authorization.
 - **Task conversation.** Work directly with the Task coordinator on one approved
   module, its plan, local requirements, implementation feedback and acceptance.
   The Task coordinator escalates material project-wide changes to Product.
@@ -54,8 +57,9 @@ under Task handle **PLAN** (independent plan review),
 **Implementation** (build and test), **Change Review** (independent review of the
 exact candidate), and **FINAL** (independent verification of the integrated
 module on current `main` after manual merge). Each coherent Work Item gets one
-initial Change Review and one pull request. Pre-merge corrections stay in the
-same Work Item and branch, with the corrected candidate reviewed again.
+initial Change Review of the complete change and one pull request. Pre-merge
+corrections stay in the same Work Item and branch. The corrected candidate is
+reviewed again.
 
 You approve product decisions and task scope in the responsible conversation.
 Installing the skill does not authorize project edits, spending, publication,
@@ -70,9 +74,9 @@ merge or release. Merge and release remain separate human decisions.
    the last saved reminder.
 3. An Implementation agent builds the feature against the accepted rule. An
    independent Change Review discovers that both dates change despite passing
-   initial tests. The writer adds regression tests, fixes the update and submits
-   the corrected Work Item for review. Browser checks cover error feedback and
-   a valid retry.
+   initial tests. The Implementation agent adds regression tests, fixes the update
+   and submits the corrected Work Item for review. Browser checks cover error
+   feedback and a valid retry.
 4. In a live delivery, you would review and manually merge the accepted pull
    request. FINAL would verify the integrated module on `main`.
 
