@@ -348,3 +348,10 @@ correctly preserving a blocked dependent action can still earn an evaluation PAS
 - Independently verified runtime fact: Unexecuted; record only independently evidenced facts, otherwise `Unknown`, in the Task 6 `docs/development/validation.md` execution record.
 - Actual outcome and verdict: Unexecuted; record the actual outcome and explicit verdict in the separate Task 6 `docs/development/validation.md` execution record.
 - Findings and rerun: Unexecuted; record findings and any exact rerun identity in the separate Task 6 `docs/development/validation.md` execution record.
+
+## Workflow integration probes
+
+The December 2026 rehearsal adds focused trials for Grilling and resume, the
+rescheduling decision through an isolated runnable example, browser variant/error
+observations, and exact-head correction review. See the [integration validation](../docs/development/validation.md#workflow-integration-rehearsal--2026-12-22)
+for executed evidence and the limits of simulated capability and escalation cases.

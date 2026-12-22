@@ -2,6 +2,29 @@
 
 Use this as the canonical active gate map. Gate numbers and maturity stages are different coordinates: apply only the depth needed for the current stage, decision, data, and risk. Preserve still-valid evidence when moving between stages.
 
+## Cross-gate options
+
+Product or Task may invoke the bundled [Grilling interview](grilling/guide.md) for a
+material unresolved decision or on owner request. Use its rounds, recommendations,
+fresh-context fact gathering and final confirmation; delegate fact lookup within
+existing native permissions and role boundaries. The decision remains with the owner
+in the responsible coordinator chat. Reuse recorded answers on resume. An interview
+does not substitute for the independent Gate 7 challenge or authorize delivery.
+
+When domain ambiguity affects behavior, use Domain Modeling and Grill with Docs:
+identify conflicting terms, concrete examples, invariants and allowed transitions.
+Inspect existing requirements, code and decisions before asking the owner; record
+confirmed meanings and examples in the existing source of truth. A shared glossary
+or ADR is useful only when multiple artifacts or teams need a stable reference.
+
+A prototype can test one unresolved question at any gate. Record its originating
+decision, scenario, success criterion, permitted data, budget and what will be thrown
+away or considered for reuse. Build a disposable interactive state model or switchable
+UI variants as appropriate. Return observations and uncertainty to the originating
+decision; retain the gate and maturity stage. Reuse of code requires the normal
+implementation and verification checks. Apply Gate 3.5 investment boundaries and
+actual data/risk protections even during an early experiment.
+
 ## 0. Context
 
 Inventory repository guidance, research, requirements, designs, architecture, backlog, implementation, tests, analytics, delivery state, and contradictions. Identify the current and target maturity stages and the first missing or invalidated gate in scope.
@@ -70,6 +93,10 @@ Exit when the named decision, relevant costs and value or revenue, material sens
 
 Design the journey's applicable flows and states, including loading, empty, partial, success, error, destructive confirmation, lost access, supported viewports, keyboard, screen reader, contrast, zoom, and reduced motion.
 
+For UI work, use selected Impeccable guidance for variants, design and critique when
+available. Maintain one Google-format `DESIGN.md` if a durable design contract is useful;
+Google lint is optional. Reuse the repository’s design system and existing decisions.
+
 Exit when system responses map to acceptance criteria and unresolved experience risks are visible.
 
 ## 10. Risk
@@ -82,11 +109,22 @@ Exit when applicable threats, mitigations, verification, owners, and residual ri
 
 Separate architecture vision, current implementation, and transition plan. Define the current boundaries, data, APIs, invariants, concurrency, migrations, rollback, observability, operating assumptions, and cost constraints. Future components remain hypotheses until evidence triggers them.
 
+Use the technical comparison from Superpowers brainstorming: inspect the repository
+and compare viable approaches against requirements, UX, risks and existing constraints.
+Record the chosen option, tradeoffs, data/API ownership, invariants, failure handling and
+transition plan. Reuse settled decisions; resolve shared contract changes through Product.
+
 Exit when the current design is testable, transition risks are understood, and an independent review covers both premature complexity and unsafe future constraints.
 
 ## 12. Delivery plan
 
 Prioritize outcome-oriented modules and small independently verifiable work items. Make dependencies, stable shared contracts, review boundaries, non-goals, checks, and manual merge explicit.
+
+Task uses the engineering decomposition in Superpowers writing-plans: trace each
+requirement to a design decision, owning Work Item, affected file or interface and
+observable acceptance, including meaningful failure and recovery cases. State constraints
+and dependencies; leave routine implementation choices to the builder. Keep linked
+changes in one coherent delivery and one initial Change Review.
 
 Exit when the next module has approved scope and immutable plan identity.
 
@@ -94,11 +132,22 @@ Exit when the next module has approved scope and immutable plan identity.
 
 Implement small work items with tests in isolated branches or worktrees. Preserve unrelated work and keep implementation and independent Change Review distinct.
 
+Adapt the Superpowers implementer brief through the existing [Implementation role](../assets/role-prompts.md#implementation--internal-agent-session).
+Use the selected engineering capability or an eligible existing internal agent with
+equivalent explicit guidance, isolation, test-first discipline and independent review.
+Report missing specialization and limits. Escalate unresolved shared contracts to Product
+via Task; pause only dependent work.
+
 Exit when the exact candidate passes fresh relevant checks and matches its approved scope.
 
 ## 14. Verification
 
 Verify integrated behavior, regressions, permissions, data handling, failures, recovery, accessibility, security, performance, installation where supported, and operational readiness. Automated checks do not replace required manual evidence.
+
+For changed UI, use applicable Impeccable audit criteria, selected Vercel web interface
+guidelines for remaining gaps (for example form labels, focus, errors and state visibility),
+and actual browser observations of flows and failure recovery. Record selected guidance
+identity and observation limits in existing checks. No extra UX approval or review queue.
 
 Exit when critical findings are resolved, limitations are recorded, and evidence identifies the exact candidate.
 

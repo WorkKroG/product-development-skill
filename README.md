@@ -48,6 +48,11 @@ For a new product, ongoing development, and resuming interrupted work, see the
 The agent instructions live in [SKILL.md](skills/product-development-workflow/SKILL.md).
 You do not need to read the development specification to use the skill.
 
+The [lifecycle map](docs/usage.md#lifecycle-map) shows the gates and conditional
+specialist capabilities. Ask for Grilling to resolve an open decision or for a bounded
+prototype to test one question. The workflow retains one entry point and uses its
+existing Task, implementation and review roles for delivery.
+
 ## Requirements and known limitations
 
 The current workflow targets Codex. Full coordination depends on native task,

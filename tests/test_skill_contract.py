@@ -464,6 +464,7 @@ class SkillContractTest(unittest.TestCase):
             "UX",
             "Security",
             "Planning",
+            "Implementation",
             "Review",
             "Verification",
         ):
