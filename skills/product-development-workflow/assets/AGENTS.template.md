@@ -71,11 +71,13 @@ Use the selected installation's `assets/role-prompts.md` and
 
 ## Editorial review
 
-Read `references/man/guide.md` from the selected Product Development Workflow installation
-at the start if not in context. Apply the workflow's MAN rule to all authored text before
-saving or sending it, including short replies, progress, UI strings, artifacts, and delegated
-work. Include the guide location and rule in delegated briefs. Check silently and report
-editorial findings only when requested.
+Follow the workflow's skill selection rule for any needed skill, including MAN. Use the
+project's applicable recorded selection and carry it into new and resumed chats and delegated
+briefs. Read the selected MAN guide at the start if not in context (by default,
+`references/man/guide.md` in the workflow installation). Apply the MAN rule to all authored
+text before saving or sending it, including short replies, progress, UI strings, artifacts,
+and delegated work. Pass the selected guide location and rule to each role. Check silently
+and report editorial findings only when requested.
 
 ## Exceptions
 

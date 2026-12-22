@@ -42,7 +42,9 @@ Native ID, Parent identity (kind and native ID), and Report to identity (kind an
 ID). A user-owned task uses a task/thread ID; an internal agent session uses an agent ID.
 Never substitute one for the other. Also include the approved scope and plan identity,
 binding sources, process and maturity identities, architecture identity, exact base/head
-when applicable, checks, constraints, and Next action.
+when applicable, checks, constraints, and Next action. Carry applicable skill selections
+and the selected MAN guide and editorial rule through the
+[role briefs](../assets/role-prompts.md), including recovery and replacement sessions.
 
 Keep each mandatory requirement traceable from its binding source to one owning Work Item
 and observable acceptance. Before dispatch, Task compares the child brief with its approved

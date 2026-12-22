@@ -117,7 +117,7 @@ Do not disable a shared copy without considering other projects that use it.
 | Symptom | Check |
 |---|---|
 | Skill is missing | Confirm the project root and `.agents/skills/product-development-workflow/SKILL.md`; restart Codex if discovery has not refreshed. |
-| Two versions appear | Identify resolved paths, select one, and explicitly disable or move the unwanted copy outside discovery directories. |
+| Competing skill versions or conflicting instructions | Identify the relevant sources and observable versions, honor mandatory rules, and ask the owner to select an eligible copy or specify an update. Record the choice in existing project decisions and reuse it while applicable. Any change to files or settings needs authorization. |
 | Skill keeps restarting discovery | Ask it to audit and reuse existing decisions; point to the project's current sources of truth. |
 | Task coordination is unavailable | Keep independent read-only work in scope; leave the dependent delivery step blocked rather than inventing tasks or approvals. |
 | A command or install is denied | Respect the denial and resolve the required permission; do not switch tools or identities to bypass it. |

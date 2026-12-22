@@ -4,10 +4,13 @@ Adapt only the assigned role prompt. Supply exact project identities, authority,
 current state at runtime; never store transient task IDs, machine paths, credentials, or
 access observations in this portable asset.
 
-Include the [editorial rule](../SKILL.md#start) in every role brief, even when copying
-only one role. Give the worker the location of `references/man/guide.md` in the selected
-installation. Each worker reads MAN if needed, silently checks all text before saving
-or sending it, and passes the same rule and guide location to any delegated role.
+Include the [skill selection rule](../SKILL.md#skill-selection), applicable recorded skill
+decisions and the [editorial rule](../SKILL.md#start) in every role brief, even when copying
+only one role or restoring a role during recovery. Give the worker the selected MAN guide
+location (by default `references/man/guide.md` in the workflow installation). Each worker
+reads the selected guide if needed, silently checks all text before saving or sending it,
+and passes the same rules, decisions and guide location to any delegated role. Route new
+conflicts to the applicable coordinator for a single owner decision.
 
 ## Model assignment matrix
 

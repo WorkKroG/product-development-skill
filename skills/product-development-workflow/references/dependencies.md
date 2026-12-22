@@ -1,6 +1,7 @@
 # Capability and Dependency Boundaries
 
-Check only the capability needed by the current dependent stage. Record the actual capability name and version when observable; a catalog or README claim is not availability proof. Specialist presence is not PASS: review its output against the gate and current risk.
+Check only the capability needed by the current dependent stage. Apply the
+[skill selection rule](../SKILL.md#skill-selection) to specialist skills. Record the actual capability name and version when observable; a catalog or README claim is not availability proof. Specialist presence is not PASS: review its output against the gate and current risk.
 
 | Capability | Purpose | Needed when | Detection | Allowed fallback | Block the gate when |
 |---|---|---|---|---|---|

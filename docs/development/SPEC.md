@@ -139,14 +139,19 @@ Until the problem is analyzed, the unknown deploy target does not block the inve
 Absolute paths of executables, current task IDs and short access-check results refer to
 to the runtime handoff; do not embed personal-machine data in shared templates.
 
-The product saves a specific version. When the installed copy changes, the coordinator shows
-divergence and stops only dependent transitions until a consistent version selection is made.
+The product saves a specific workflow version and checks its observable loaded identity.
+Unknown loaded identity remains unknown. When a concrete divergence affects the selection,
+the coordinator shows it and pauses only dependent transitions until selection is resolved.
+For any needed skill, including MAN and specialists, use the
+[skill selection rule](../../skills/product-development-workflow/SKILL.md#skill-selection).
+The owner's applicable decision is retained in existing project decisions and passed to
+new or resumed chats and delegated roles. Source changes need their own authorization and
+write permission.
 The first installation method is a documented copy of a specific release/commit in reality
 supported discovery location, with a check to see which skill is available to Codex.
 A symlink to a moving working branch does not count as version pinning.
 
-Don't keep two indistinguishable active versions of the same skill and don't assume automatic
-merging instructions. Check installation paths in the target environment using
+Do not mix competing active versions of the same skill or assume their instructions merge. Check installation paths in the target environment using
 [official documentation](https://learn.chatgpt.com/docs/build-skills).
 Do not change the shared installed skill silently: it may serve other products.
 
