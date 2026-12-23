@@ -13,6 +13,14 @@ class SkillContractTest(unittest.TestCase):
         self.assertTrue(path.is_file(), f"missing active skill file: {relative_path}")
         return path.read_text(encoding="utf-8")
 
+    def test_selected_package_has_one_strict_release_version(self):
+        frontmatter = self.read_active("SKILL.md").split("---", 2)[1]
+        metadata = re.search(r"(?m)^metadata:\s*\n((?: +[^\n]*\n)+)", frontmatter)
+        self.assertIsNotNone(metadata, "package must have metadata.version")
+        versions = re.findall(r"(?m)^ +version: *([^\n]+)$", metadata.group(1))
+        self.assertEqual(len(versions), 1)
+        self.assertRegex(versions[0], r'^"(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)"$')
+
     def model_rows(self, content, start, end):
         section = content[content.index(start) : content.index(end, content.index(start))]
         rows = {}

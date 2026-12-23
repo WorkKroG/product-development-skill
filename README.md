@@ -112,6 +112,18 @@ useful investigation. Do not implement or purchase anything yet.
 For more on starting a product, ongoing development and resuming interrupted
 work, see the [usage guide](docs/usage.md).
 
+## Releases and updates
+
+Workflow's package version is recorded in its `SKILL.md`. Published releases,
+when available, are identified by matching version tags in
+[GitHub Releases](https://github.com/WorkKroG/product-development-skill/releases).
+Install a verified release commit or pin a reviewed SHA for supervised testing.
+Product can notify you of newer verified releases at project start or resume,
+subject to local permissions and a daily rolling check. You may update with
+explicit consent, defer, skip that version, or request manual-only checks.
+The [installation guide](docs/installation.md#update-rollback-or-remove) covers
+safe switching, legacy onboarding and rollback.
+
 ## Requirements and known limitations
 
 The current workflow targets Codex. Full coordination depends on native task,

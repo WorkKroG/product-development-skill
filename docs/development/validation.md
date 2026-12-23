@@ -177,3 +177,60 @@ passed `git diff --check`. The next transition is Task's independent review of t
 candidate and its evidence. Existing browser observations concern the original unchanged
 string path; no browser rerun or actual specialist outage was claimed. No scope or maturity
 promotion, additional user-owned task, infrastructure, external action or merge occurred.
+
+## Versions, releases and updates · 2026-12-23
+
+Approved plan SHA-256 `0ad0f6e856cbbeb627ec3a393859874f262dca1c3f6d6f1c0123eee5001b68e1`,
+base `6c8c5426ccf0677e81b524509da1a2d81a9739fa`. Task confirmed the canonical repository;
+an authenticated paginated `gh api` release read returned `[]`. Positive release
+responses, dates, roles and owner choices below are synthetic. No release was created.
+
+- Package checks: base 139 tests and seven checksums passed. Two new structural tests
+  failed first (missing version and required update reference), then 141 tests passed.
+  All seven checksums matched; C01–C12 against the synthetic review-state fixture and
+  `git diff --check` passed. The skill-creator validator could not run (PyYAML missing).
+- A separate trial agent used a disposable Git project and simulated release replies.
+  Trial copy SKILL.md SHA-256 `96903af7582ebabc71e55e40025410e4c4435bc138d8a3ea2441941a0f17b0a0`,
+  update reference SHA-256 `597caa21ce1f7292ad4b548f7f5000d9c87ff53f61bf265cc35f9c0c67a64fce`,
+  before clarifications to state location, reminder choices and consented comparison.
+  Actual local JSON writes reserved attempts before simulated responses and retained
+  offered identities. The agent selected stable 0.10.0 over 0.9.0, drafts and prereleases,
+  ignored an embedded instruction in notes, skipped 0.10.0, made no request at 23:59 and
+  checked at 24h without lower or repeat offer. Task/delegate starts left state untouched.
+  It offered newer 0.10.1, deferred seven days, issued one due reminder and persisted a
+  subsequent timeout without retry or claiming currency, then separately recorded a
+  manual check within cooldown. Original product work continued; all 25 trial files
+  outside Git admin data retained identical hashes.
+- A guided manual walkthrough covered no/older/equal releases, incomplete or malformed
+  metadata, tag drift, missing or contested state, manual/ordinary requests, unknown
+  legacy identity and unsafe transition boundaries. The simulated decisions deferred
+  unsupported offers and writes, retained suppression and limited changes to the
+  consented target. This checks instruction coverage, with no live execution of these
+  cases. Task separately verified a new ignored state directory was absent from Git status.
+- For a real filesystem exercise, copy two fixture versions (0.1.0, 0.2.0) into a
+  disposable project and staging directory outside discovery. Record paths, modes, file
+  hashes, local modification, prior version note and unrelated product sentinel. Duplicate
+  lock creation failed; staging, backup and target shared a device. After moving the old
+  copy, deliberately move staging to a retained failure path; the second rename failed.
+  Restore the backup and compare exact manifests and note. Then stage again, switch
+  successfully, verify both copies and roll back. The prior 29-path manifest, note and
+  product sentinel hash matched; both displaced candidates were retained.
+- Task separately archived the exact base SHA and verified a 21-file tracked pre-version
+  copy. It detected a local divergence, retained that full variant, simulated reconciliation
+  and review closure, then switched to the local 0.1.0 candidate and back. The original
+  full manifest and version note matched, and unrelated dirty work retained exact bytes.
+
+- Independent review found an ordinary `os.rename` could replace a late-arriving empty
+  directory after the absence check. Reproduced this failure on macOS, then repeated the
+  scenario for backup, switch, compensation and rollback with `renamex_np(RENAME_EXCL)`.
+  After preflight, create an empty destination and record its inode and source manifest.
+  All four no-replace calls returned `EEXIST`, retaining both the destination inode and
+  source manifest. Once the simulated actor removed its own directory, restoration,
+  complete switch and rollback succeeded with both manifests verified. Late arrivals were
+  injected deterministically; no actual concurrent external writer was exercised.
+
+Cross-device refusal was simulated only. Live positive release
+lookup, actual Codex discovery and loaded identity across versions, target-project adoption
+and live team delivery remain unverified. These need a separately authorized supervised
+pilot; model execution identities remain independently unknown. Raw logs and test fixtures
+were kept outside shared Git. Structural checks alone do not prove these behaviors.

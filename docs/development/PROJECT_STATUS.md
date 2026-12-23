@@ -1,7 +1,7 @@
 # Project direction
 
 Date: 2026-09-14. Product: Product Development Workflow.
-Repository: `WorkKroG/product-development-harness` (repository slug unchanged).
+Repository: `WorkKroG/product-development-skill` (current canonical repository).
 
 ## Current stage
 

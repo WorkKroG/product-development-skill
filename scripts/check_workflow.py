@@ -54,6 +54,7 @@ REQUIRED_ACTIVE_FILES = (
     "skills/product-development-workflow/references/man/references/primery.md",
     "skills/product-development-workflow/references/man/references/proverka.md",
     "skills/product-development-workflow/references/quality-gates.md",
+    "skills/product-development-workflow/references/updates.md",
 )
 
 REVISION_PATHS = tuple(sorted(set(REQUIRED_ACTIVE_FILES) | set(BASELINE_FILES)))

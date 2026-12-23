@@ -92,6 +92,11 @@ class WorkflowCheckerCoreTest(unittest.TestCase):
         (self.root / "review-state.json").write_bytes(b'{"fixture":"two"}')
         self.assertEqual(before_state, self.checker.compute_revision(self.root))
 
+    def test_revision_and_required_files_cover_update_reference(self):
+        path = "skills/product-development-workflow/references/updates.md"
+        self.assertIn(path, self.checker.REQUIRED_ACTIVE_FILES)
+        self.assertIn(path, self.checker.REVISION_PATHS)
+
     def test_revision_and_required_files_cover_bundled_man(self):
         self.populate_revision_inputs()
         directory = "skills/product-development-workflow/references/man"

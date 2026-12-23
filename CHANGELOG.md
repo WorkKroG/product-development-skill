@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Add package version `0.1.0`, verified GitHub release notifications in Product,
+  owner-consented staged update and rollback guidance, and maintainer release instructions.
+
 - Integrate bounded decision interviews, domain modeling, prototypes, UX and engineering guidance into existing gates and roles; include a user-facing lifecycle map.
 
 - Bundle MAN for silent editing of every role's prose, including messages and interface copy.
@@ -15,5 +18,5 @@
 - Make Gate 8 reuse current Gate 3.5 evidence and deepen finance only for the named investment.
 - Add five maturity stages with separate architecture vision, current implementation, and transition planning.
 
-This is an unreleased candidate for supervised testing. End-to-end installation,
-update, rollback, live coordination, and production release remain unverified.
+This is an unreleased candidate for supervised testing. Live Codex installation,
+update and rollback adoption, coordination, and production release remain unverified.
