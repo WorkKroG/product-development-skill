@@ -1,6 +1,8 @@
 ---
 name: product-development-workflow
 description: Guide a digital product through evidence-based discovery, staged implementation, verification, release, and learning in Codex. Use when starting, resuming, auditing, or preparing a product, module, or release while preserving existing evidence and selecting the next incomplete gate.
+metadata:
+  version: "0.1.0"
 ---
 
 # Product Development Workflow
@@ -51,7 +53,7 @@ requested. MAN is bundled and requires no separate installation, gate, service, 
 1. Determine whether the request is to start, resume, audit, work on a module, or prepare a release.
 2. Read existing repository guidance and artifacts; recognize their current names instead of creating duplicates.
 3. When known, establish the selected release, commit, or content identity and compare it with the actually loaded identity.
-4. Surface the version state as matched, unknown, ambiguous, or mismatched.
+4. Surface the version state as matched, unknown, ambiguous, or mismatched. For Product only, on active project start/resume or explicit owner request, follow [release checks and updates](references/updates.md). Respect the request’s read/write boundary; continue the requested work when the check is unavailable.
 5. Determine the current and target maturity stage.
 6. Select the first missing or invalidated gate within that stage's scope.
 7. Return one recommended next action; ask only for a decision that existing evidence cannot answer.

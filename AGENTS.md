@@ -76,7 +76,7 @@ each role. Check silently and give editorial audits or change lists only when re
 
 ## GitHub and verification
 
-GitHub host: `github.com`. Repository: `WorkKroG/product-development-harness` (public).
+GitHub host: `github.com`. Repository: `WorkKroG/product-development-skill` (public).
 Use `gh` as the sole GitHub service client, with explicit host/repository and a bounded
 authenticated read check before the first service action. Discover the installed executable
 without reading tokens. Git handles fetch, local commits and separately authorized push.

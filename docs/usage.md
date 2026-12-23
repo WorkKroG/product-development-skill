@@ -112,6 +112,22 @@ reason and evidence pointer. Local decisions stay in the Task; changes affecting
 shared architecture, scope, dependencies, or material cost/risk/schedule go to
 Product. Native capability availability is checked, not assumed.
 
+## Workflow release notifications
+
+At active project start or resume, Product can check published releases at most
+once per rolling 24 hours, when existing access and reliable local state permit.
+It offers a verified newer release once, with its commit, material changes and
+compatibility or migration limitations. Choose to update the selected copy,
+defer for seven days (one eligible reminder), or skip that release. A newer
+version can still be offered. Ask Product for a manual check or manual-only
+policy whenever needed. Task coordinators and internal roles do not run automatic
+checks. Existing work continues if a check cannot run.
+
+Updating the workflow requires your consent and a safe boundary for active tasks.
+Product preserves the previous package and verifies disk, discovery and loaded
+identity separately. See [installation and recovery](installation.md#update-rollback-or-remove)
+for legacy copies, a supervised SHA installation, and rollback.
+
 ## Writing and model defaults
 
 If relevant global, project-local or bundled skill instructions genuinely conflict or different versions compete for the same work,
